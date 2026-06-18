@@ -1,0 +1,23 @@
+/*
+ * Estilos globais da aplicação.
+ *
+ * A linha abaixo importa o Tailwind CSS v4. No Tailwind v4 não existe mais o
+ * arquivo `tailwind.config.js` obrigatório nem as diretivas @tailwind base/
+ * components/utilities — um único `@import "tailwindcss";` já traz o reset
+ * (preflight), as variáveis de tema e todas as classes utilitárias.
+ *
+ * O processamento acontece via PostCSS: veja `.postcssrc.json`, que registra o
+ * plugin `@tailwindcss/postcss`. O Angular CLI detecta esse arquivo
+ * automaticamente durante o build.
+ */
+@import "tailwindcss";
+
+/*
+ * Pequenos ajustes globais. Tudo que for específico de um componente deve ficar
+ * no template do próprio componente (classes Tailwind); aqui só vão estilos
+ * realmente globais.
+ */
+html,
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}

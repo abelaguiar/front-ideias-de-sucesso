@@ -1,0 +1,9 @@
+{
+  "//": "Proxy de desenvolvimento. Tudo que começar com /api é encaminhado para a API Java em localhost:8080, evitando CORS durante o ng serve. Ligado no angular.json (serve.options.proxyConfig).",
+  "/api": {
+    "target": "http://localhost:8080",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
